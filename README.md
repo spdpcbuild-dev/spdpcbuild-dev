@@ -6,7 +6,7 @@ I run [SPD PC Build](https://www.spdpcbuild.pl) (PC building and service) and [S
 
 ### What I do
 
-- Endpoint management and automation: Windows, Intune, Action1, PowerShell
+- Endpoint management and automation: Windows, Action1, PowerShell
 - Self-hosting: Linux, Docker, MikroTik (MTCNA)
 - PC building, diagnostics and service
 - Lightweight websites at [spdweb.pl](https://www.spdweb.pl)
