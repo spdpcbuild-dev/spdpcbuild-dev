@@ -14,6 +14,7 @@ I run [SPD PC Build](https://www.spdpcbuild.pl) (PC building and service) and [S
 ### Projects
 
 - **[SPDpage](https://github.com/spdpcbuild-dev/spdpage)**: a homelab start page with themes, set up entirely in the browser. Fork of Homepage.
+- **[SPDnote](https://github.com/spdpcbuild-dev/spdnote)**: a self-hosted, collaborative notebook inspired by OneNote, with shared notebooks, rich-text editing, attachments and task management. Your notes, your server.
 - **[HBM](https://github.com/spdpcbuild-dev/hbm)**: HomeLab Backup Manager, one panel for backups and restores of a whole homelab. First public release planned for Q1 2027.
 
 ### Links
