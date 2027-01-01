@@ -2,7 +2,8 @@
 
 IT specialist based in Poland.
 
-I run [SPD PC Build](https://www.spdpcbuild.pl) (PC building and service) and [SPD PC Remote Care](https://www.spdpcrc.pl) (remote IT care), and I write about PC hardware at [spdpc.pl](https://www.spdpc.pl). After hours I build tools for homelabs.
+I run [SPD PC Build](https://www.spdpcbuild.pl) (PC building and service) and [SPD PC Remote Care](https://www.spdpcrc.pl) (remote IT care) and [SPDweb](https://www.spdweb.pl) (remote IT care). 
+I also write about PC hardware at [spdpc.pl](https://www.spdpc.pl). After hours I build tools for homelabs.
 
 ### What I do
 
